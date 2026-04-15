@@ -1,16 +1,4 @@
-# help_instruction_app
+<img width="1920" height="1080" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/85809b11-4bcf-4757-a97e-5063620042ce" />
+<img width="1920" height="1080" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/6df07935-c0d9-4761-8bd8-4a3396d4a441" />
+<img width="1920" height="1080" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/f28f69dc-3b61-45f0-a74c-fa6960eb252a" />
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
